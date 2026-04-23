@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>杉原 剛 氏 — 最近の活動 | アタラ合同会社</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;500;700;900&family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #0a0e27; --bg-2: #131938; --accent: #00d4ff; --accent-2: #ff006e;
+    --text: #e8ecf1; --muted: #8a93a8;
+    --card: rgba(255,255,255,0.04); --border: rgba(255,255,255,0.08);
+  }
+  html, body { background: var(--bg); color: var(--text); font-family: 'Noto Sans JP', 'Inter', sans-serif; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  body::before {
+    content: ""; position: fixed; inset: 0; z-index: -1;
+    background:
+      radial-gradient(800px 500px at 10% 0%, rgba(0,212,255,0.18), transparent 60%),
+      radial-gradient(700px 500px at 100% 20%, rgba(255,0,110,0.12), transparent 60%),
+      radial-gradient(900px 600px at 50% 100%, rgba(112,72,255,0.15), transparent 60%);
+  }
+  .nav { position: sticky; top: 0; backdrop-filter: blur(14px); background: rgba(10,14,39,0.6); border-bottom: 1px solid var(--border); z-index: 50; }
+  .nav-inner { max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; justify-content: space-between; align-items: center; }
+  .brand { font-weight: 900; letter-spacing: 0.05em; font-size: 1.05rem; }
+  .brand span { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .nav a { color: var(--muted); text-decoration: none; margin-left: 28px; font-size: 0.9rem; transition: color 0.2s; }
+  .nav a:hover { color: var(--accent); }
+  .hero { max-width: 1200px; margin: 0 auto; padding: 100px 32px 80px; }
+  .eyebrow { display: inline-block; padding: 6px 14px; border: 1px solid var(--border); border-radius: 100px; font-size: 0.75rem; color: var(--accent); letter-spacing: 0.15em; margin-bottom: 28px; }
+  h1 { font-size: clamp(2.4rem, 6vw, 4.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 24px; }
+  h1 .grad { background: linear-gradient(120deg, #00d4ff 0%, #7048ff 50%, #ff006e 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { font-size: 1.15rem; color: var(--muted); max-width: 720px; }
+  .meta { display: flex; gap: 24px; margin-top: 36px; flex-wrap: wrap; }
+  .meta-item { font-size: 0.85rem; color: var(--muted); }
+  .meta-item strong { color: var(--text); display: block; margin-bottom: 4px; font-size: 0.95rem; }
+  section { max-width: 1200px; margin: 0 auto; padding: 64px 32px; }
+  .section-title { font-size: 0.8rem; letter-spacing: 0.25em; color: var(--accent); margin-bottom: 12px; }
+  .section-h { font-size: clamp(1.8rem, 3.5vw, 2.6rem); font-weight: 700; margin-bottom: 48px; letter-spacing: -0.01em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 32px; transition: all 0.3s ease; position: relative; overflow: hidden; }
+  .card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transform: scaleX(0); transform-origin: left; transition: transform 0.4s; }
+  .card:hover { transform: translateY(-4px); border-color: rgba(0,212,255,0.3); }
+  .card:hover::before { transform: scaleX(1); }
+  .card-tag { display: inline-block; font-size: 0.7rem; padding: 4px 10px; background: rgba(0,212,255,0.12); color: var(--accent); border-radius: 4px; margin-bottom: 14px; letter-spacing: 0.1em; }
+  .card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; line-height: 1.4; }
+  .card p { color: var(--muted); font-size: 0.92rem; }
+  .card .date { color: var(--accent); font-size: 0.78rem; margin-top: 16px; font-family: 'Inter', sans-serif; }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .theme { padding: 28px 24px; border: 1px solid var(--border); border-radius: 14px; background: linear-gradient(135deg, rgba(0,212,255,0.05), rgba(255,0,110,0.04)); }
+  .theme-num { font-family: 'Inter', sans-serif; font-size: 0.85rem; color: var(--accent); margin-bottom: 8px; }
+  .theme h4 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+  .theme p { color: var(--muted); font-size: 0.85rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .link-pill { padding: 12px 22px; border: 1px solid var(--border); border-radius: 100px; color: var(--text); text-decoration: none; font-size: 0.88rem; transition: all 0.2s; background: var(--card); }
+  .link-pill:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  footer { max-width: 1200px; margin: 0 auto; padding: 48px 32px; text-align: center; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="brand">SUGIHARA <span>/ ATARA</span></div>
+    <div>
+      <a href="#activity">Activity</a>
+      <a href="#themes">Themes</a>
+      <a href="#links">Links</a>
+    </div>
+  </div>
+</nav>
+<header class="hero">
+  <span class="eyebrow">DIGITAL MARKETING LEADER</span>
+  <h1>杉原 剛<br /><span class="grad">デジタル広告の最前線で<br />語り続ける CEO</span></h1>
+  <p class="lead">アタラ合同会社 代表取締役 CEO。AI エージェント、Google 広告戦略、Cookie レス時代のデータ活用まで——日本のデジタルマーケティング業界を牽引する論客の最近の活動をまとめました。</p>
+  <div class="meta">
+    <div class="meta-item"><strong>アタラ合同会社</strong>代表取締役 CEO</div>
+    <div class="meta-item"><strong>専門</strong>デジタル広告 / Martech / AI</div>
+    <div class="meta-item"><strong>連載</strong>Web担当者Forum</div>
+  </div>
+</header>
+<section id="activity">
+  <div class="section-title">RECENT ACTIVITY</div>
+  <h2 class="section-h">最近の活動</h2>
+  <div class="grid">
+    <article class="card"><span class="card-tag">COLUMN</span><h3>もうAIに指示はいらない…？ 自律型AIエージェントで仕事が"超ラク"になるかも</h3><p>Web担当者Forum 連載「杉原剛のデジタル・パースペクティブ」より。自律型 AI エージェントがマーケティング業務にもたらす変化を解説。</p><div class="date">2025.07.30 — Web担当者Forum</div></article>
+    <article class="card"><span class="card-tag">COLUMN</span><h3>Google Marketing Live 2025 〜AIが切り拓く広告の新境地〜</h3><p>Google の最新広告戦略、Performance Max の進化、AI による広告運用の自動化トレンドを解説。</p><div class="date">2025.06.13 — Web担当者Forum</div></article>
+    <article class="card"><span class="card-tag">DIALOGUE</span><h3>サードパーティ Cookie の代替策、推定 ID「IM-UID」とは？</h3><p>インティメート・マージャー社 簗島社長との対談。Cookie レス時代の ID ソリューションを論じる。</p><div class="date">2025.04 — Web担当者Forum</div></article>
+    <article class="card"><span class="card-tag">SEMINAR</span><h3>Cookie 規制と対策の現在地および 2025 年への TODO</h3><p>MarkeZine プレミアムセミナーに登壇。Cookie 対策の最新ロードマップを解説。</p><div class="date">MarkeZine Premium</div></article>
+    <article class="card"><span class="card-tag">WEBINAR</span><h3>ChatGPT 時代の広告運用者の仕事</h3><p>アタラ公式ウェビナー。生成 AI が運用者の業務をどう変えるかを実例ベースで紹介。</p><div class="date">2026.04.22 — Online</div></article>
+    <article class="card"><span class="card-tag">WEBINAR</span><h3>AI で成果を引き出す！P-MAX 活用セミナー</h3><p>Google P-MAX キャンペーンの実践的活用法を、AI 時代の運用視点から解説。</p><div class="date">2026.05.13 — Online</div></article>
+  </div>
+</section>
+<section id="themes">
+  <div class="section-title">FOCUS AREAS</div>
+  <h2 class="section-h">注目しているテーマ</h2>
+  <div class="themes">
+    <div class="theme"><div class="theme-num">01</div><h4>自律型 AI エージェント</h4><p>マーケ業務の自動化と運用者の役割再定義</p></div>
+    <div class="theme"><div class="theme-num">02</div><h4>Google 広告 × AI</h4><p>P-MAX、Performance Max を中核とする戦略</p></div>
+    <div class="theme"><div class="theme-num">03</div><h4>Cookie レス時代</h4><p>推定 ID、ファーストパーティデータの活用法</p></div>
+    <div class="theme"><div class="theme-num">04</div><h4>運用者のキャリア</h4><p>AI 時代に求められるスキルの再定義</p></div>
+  </div>
+</section>
+<section id="links">
+  <div class="section-title">REFERENCES</div>
+  <h2 class="section-h">参考リンク</h2>
+  <div class="links">
+    <a class="link-pill" href="https://www.atara.co.jp/" target="_blank">アタラ公式サイト</a>
+    <a class="link-pill" href="https://webtan.impress.co.jp/l/14062" target="_blank">Web担 連載一覧</a>
+    <a class="link-pill" href="https://webtan.impress.co.jp/e/2025/07/30/49767" target="_blank">AI エージェント記事</a>
+    <a class="link-pill" href="https://webtan.impress.co.jp/e/2025/06/13/49477" target="_blank">Google Marketing Live 2025</a>
+    <a class="link-pill" href="https://markezine.jp/news/detail/46967" target="_blank">MarkeZine 講演告知</a>
+  </div>
+</section>
+<footer>© 2026 — Activity summary of Mr. Takeshi Sugihara (ATARA). Compiled from publicly available web sources. Not affiliated with ATARA.</footer>
+</body>
+</html>
